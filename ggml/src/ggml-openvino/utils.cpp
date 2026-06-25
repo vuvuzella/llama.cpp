@@ -844,7 +844,8 @@ enum ggml_status naive_compute(ggml_cgraph * cgraph,
                 osh.size()>2?osh[2]:0, osh.size()>3?osh[3]:0,
                 output_tensor.data(), res_ggml->name, (int)res_ggml->op);
         }
-        std::memcpy(ggml_tensor->data, output_tensor.data(), output_tensor.get_byte_size());
+        // std::memcpy(ggml_tensor->data, output_tensor.data(), output_tensor.get_byte_size());
+
     }
     infer_request->infer();
     return GGML_STATUS_SUCCESS;
